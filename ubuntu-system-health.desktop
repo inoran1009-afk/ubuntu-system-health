@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Ubuntu System Health
+Comment=Check local system health and control optional bandwidth sharing
+Exec=ubuntu-system-health
+Icon=utilities-system-monitor
+Terminal=false
+Categories=System;Utility;

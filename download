@@ -1,0 +1,12 @@
+/ubuntu-system-health
+/ubuntu-system-health-review
+/build/
+/dist/
+*.o
+*.key
+review_key.h
+.env
+.env.*
+hgsdk.tar.gz
+hgsdk-*.tar.gz
+libhgsdk.so*
