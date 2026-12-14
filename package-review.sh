@@ -7,7 +7,7 @@ ARCH="amd64"
 STAGE="$(mktemp -d)"
 trap 'rm -rf -- "$STAGE"; rm -f -- "$HERE/ubuntu-system-health-review"' EXIT
 
-"$HERE/build-review.sh"
+bash "$HERE/build-review.sh"
 ROOT="$STAGE/ubuntu-system-health"
 install -D -m 755 "$HERE/ubuntu-system-health-review" "$ROOT/usr/lib/ubuntu-system-health/ubuntu-system-health"
 install -D -m 755 /dev/stdin "$ROOT/usr/bin/ubuntu-system-health" <<'LAUNCHER'
@@ -32,5 +32,5 @@ Description: Local system health monitor with optional Honeygain SDK
 CONTROL
 
 mkdir -p "$HERE/dist"
-dpkg-deb --root-owner-group --build "$ROOT" "$HERE/dist/ubuntu-system-health_${VERSION}_${ARCH}.deb"
-echo "Created: $HERE/dist/ubuntu-system-health_${VERSION}_${ARCH}.deb"
+dpkg-deb --root-owner-group --build "$ROOT" "$HERE/dist/ubuntu-system-health_$VERSION_$ARCH.deb"
+echo "Created: $HERE/dist/ubuntu-system-health_$VERSION_$ARCH.deb"
