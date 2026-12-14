@@ -32,5 +32,5 @@ Description: Local system health monitor with optional Honeygain SDK
 CONTROL
 
 mkdir -p "$HERE/dist"
-dpkg-deb --root-owner-group --build "$ROOT" "$HERE/dist/ubuntu-system-health_$VERSION_$ARCH.deb"
-echo "Created: $HERE/dist/ubuntu-system-health_$VERSION_$ARCH.deb"
+dpkg-deb --root-owner-group --build "$ROOT" "$HERE/dist/ubuntu-system-health_"$VERSION"_"$ARCH".deb"
+echo "Created: $HERE/dist/ubuntu-system-health_"$VERSION"_"$ARCH".deb"
